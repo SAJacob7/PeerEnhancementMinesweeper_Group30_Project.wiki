@@ -2,7 +2,7 @@
 **_Date_:** September 23, 2025 <br />
 **_Time_:** 11:30-1:00 PM <br />
 **_Location_:** In-person Meeting <br />
-**_Objective_:** Start Project 2: Maintenance <br />
+**_Objective_:** Start Project 2 - Maintenance <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 
 **_Individual Contributions_:** <br />
