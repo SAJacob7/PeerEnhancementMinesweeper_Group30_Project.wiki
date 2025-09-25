@@ -23,10 +23,10 @@
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 1 hour
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/53
+  * I worked on implementing the AI difficulty selection feature by updating both the ui.py and board.py files to handle user input and integrate with the AI's logic. I also debugged a small typo and a logical flaw in the original code, which now allows the AI to make moves correctly without hitting flagged cells. Finally, I slightly restructured the game's turn-based flow to ensure the board is rendered clearly after both the player's and the AI's turns.
+  * Estimated Person-Hours:<b> 2 Hours
+  * Actual Person-Hours:<b> 6 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/54
   * I worked on creating our additional feature, which was to create a hint system, where the user can ask for up to 2 hints. This will give them a 0-cell option to reveal. I also worked on integrating and cleaning up some of the code. Specifically, I helped with the back and forth option for the AI-mode. I also created a timer for the game.
