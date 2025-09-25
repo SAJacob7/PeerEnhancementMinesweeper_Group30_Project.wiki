@@ -14,9 +14,9 @@
   * Actual Person-Hours: <b> 3 hours 
 * Kusuma: 
   * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+ * I implemented the Hard AI mode by adding a new function to board.py. I helped with debugging and refactoring the ask_input code. Anna, Sophia, and I collaborated to fix some bugs such as asking the user if they wanted to play with AI mode. Added comments to my code and helped ensure the logic of events was correct throughout the code.
+  * Estimated Person-Hours: <b> 3 hours 
+  * Actual Person-Hours: <b> 3 hours 
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/57
   * Print the board key in terminal after the first reveal for debugging. Also created the digital form of our UML diagram. 
