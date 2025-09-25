@@ -9,7 +9,7 @@
 
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
-  * I implemented the easy AI mode by adding a function to board.py. I also helped Sophia with debugging her code. Kusuma, Sophia, and I collaborated to fix some bugs (like making sure you can choose to play with AI or not) and refactored some of Nimra's code.
+  * I implemented the Easy AI mode by adding a function to board.py. I also helped Sophia with debugging her code. Kusuma, Sophia, and I collaborated to fix some bugs (like making sure you can choose to play with AI or not) and refactored some of Nimra's code.
   * Estimated Person-Hours: <b> 3 hours 
   * Actual Person-Hours: <b> 3 hours 
 * Kusuma: 
