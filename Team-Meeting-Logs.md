@@ -18,10 +18,10 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Nikka:
-  * Tickets Worked On:
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
+  * Print a board key in terminal after the first reveal for debugging. Also created the digital form of our UML diagram. 
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 1 hour
 * Nimra: 
   * Tickets Worked On: 
   * 
@@ -35,6 +35,7 @@
 <br/>
 
 **_Tickets Worked On_:** <br />
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 25 and continue working on Project 2. <br />
