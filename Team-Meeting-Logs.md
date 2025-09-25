@@ -10,16 +10,16 @@
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
   * I implemented the easy AI mode by adding a function to board.py. I also helped Sophia with debugging her code. Kusuma, Sophia, and I collaborated to fix some bugs (like making sure you can choose to play with AI or not) and refactored some of Nimra's code.
-  * Estimated Person-Hours: 3 hours 
-  * Actual Person-Hours: 3 hours 
+  * Estimated Person-Hours: <b> 3 hours 
+  * Actual Person-Hours: <b> 3 hours 
 * Kusuma: 
   * Tickets Worked On: 
   * 
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Nikka:
-  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
-  * Print a board key in terminal after the first reveal for debugging. Also created the digital form of our UML diagram. 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/57
+  * Print the board key in terminal after the first reveal for debugging. Also created the digital form of our UML diagram. 
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 1 hour
 * Nimra: 
@@ -36,6 +36,6 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/57
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 25 and continue working on Project 2. <br />
