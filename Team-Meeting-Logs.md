@@ -29,7 +29,7 @@
   * Actual Person-Hours:<b> 
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/54
-  * I worked on creating our additional feature, which was to create a hint system, where the user can ask for up to 2 hints. This will give them a 0-cell option to reveal. I also worked on integrating and cleaning up some of the code. Specifically, I helped with the back and forth option for the AI-mode.
+  * I worked on creating our additional feature, which was to create a hint system, where the user can ask for up to 2 hints. This will give them a 0-cell option to reveal. I also worked on integrating and cleaning up some of the code. Specifically, I helped with the back and forth option for the AI-mode. I also created a timer for the game.
   * Estimated Person-Hours:<b> 3 hours
   * Actual Person-Hours:<b> 3 hours
 <br/>
@@ -38,5 +38,6 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/50
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/57
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/54
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/58
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 25 and continue working on Project 2. <br />
