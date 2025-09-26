@@ -39,5 +39,7 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/57
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/54
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/58
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/53
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 25 and continue working on Project 2. <br />
