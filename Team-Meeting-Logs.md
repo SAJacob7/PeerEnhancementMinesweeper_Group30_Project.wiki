@@ -69,10 +69,10 @@
   * Estimated Person-Hours:<b> 3 hours 
   * Actual Person-Hours:<b> 5 hours 
 * Nimra: 
-  * Tickets Worked On: 
-  *  
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  * Initiated the documentation process by setting up the overall template and structure. As part of it, I drafted the "Data flow" section, outlining how the information moves between components in the entire game code.
+  * Estimated Person-Hours:<b> 2 Hours
+  * Actual Person-Hours:<b> 5 Hours
 * Sophia: 
   * Tickets Worked On: 
   * 
@@ -111,10 +111,10 @@
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 1 hour  
 * Nimra: 
-  * Tickets Worked On: 
-  *  
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  *  I completed writing the detailed data flow section in the Architecture documentation. Basically focusing on how the AI, hint system, and timer features interact between ui.py and board.py. Most of my work included refining the explanation and highlighting the enhancements we implemented.
+  * Estimated Person-Hours:<b> 1 Hour
+  * Actual Person-Hours:<b> 1 Hour
 * Sophia: 
   * Tickets Worked On: 
   * 
