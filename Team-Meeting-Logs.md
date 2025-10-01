@@ -126,4 +126,4 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
 * 
 
-**_Follow-Up Actions_:** Demo our projection on Thursday, October 02. <br />
+**_Follow-Up Actions_:** Demo our project on Thursday, October 02. <br />
