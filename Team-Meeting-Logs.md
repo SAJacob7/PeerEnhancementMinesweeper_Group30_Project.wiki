@@ -43,3 +43,87 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 25 and continue working on Project 2. <br />
+
+# Team Meeting 09.27
+**_Date_:** September 27, 2025 <br />
+**_Time_:** 2:15-6:30 PM <br />
+**_Location_:** Discord Meeting <br />
+**_Objective_:** Fix Medium and Hard AI in Project 2 - Maintenance <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Nikka:
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51
+  * I worked on and finished the Medium AI Solver, but the requirements changed so the rest of the group helped me update the Medium AI functionality. 
+  * Estimated Person-Hours:<b> 3 hours 
+  * Actual Person-Hours:<b> 5 hours 
+* Nimra: 
+  * Tickets Worked On: 
+  *  
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51
+* 
+
+**_Follow-Up Actions_:** Create the System Architecture document next meeting. <br />
+
+# Team Meeting 10.01
+**_Date_:** October 01, 2025 <br />
+**_Time_:** 1:00-2:00 PM <br />
+**_Location_:** Discord Meeting <br />
+**_Objective_:** Create the System Architecture document for Project 2 - Maintenance <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Nikka:
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  * I worked on updating the methodology section, added tickets, estimated hours, and actual hours to the document. 
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 1 hour  
+* Nimra: 
+  * Tickets Worked On: 
+  *  
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+* 
+
+**_Follow-Up Actions_:** Demo our projection on Thursday, October 02. <br />
