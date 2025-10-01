@@ -46,7 +46,7 @@
 
 # Team Meeting 09.27
 **_Date_:** September 27, 2025 <br />
-**_Time_:** 2:15-6:30 PM <br />
+**_Time_:** 2:15-6:45 PM <br />
 **_Location_:** Discord Meeting <br />
 **_Objective_:** Fix Medium and Hard AI in Project 2 - Maintenance <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
