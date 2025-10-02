@@ -59,10 +59,10 @@
   * Estimated Person-Hours: <b> 3 hours
   * Actual Person-Hours: <b> 5 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
+  * I worked on reimplementing Hard AI mode along side my team due to the change in requirements. I also helped with providing feedback on the Medium AI Solver.
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours: <b> 5 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51
   * I worked on and finished the Medium AI Solver, but the requirements changed so the rest of the group helped me update the Medium AI functionality. 
@@ -101,10 +101,10 @@
   * Estimated Person-Hours: <b> 1 hour 
   * Actual Person-Hours: <b> 1 hour
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  * I worked on the components section of the documentation, explaining the new AI components (easy, medium, hard) and the Hidden and Timer features. I also helped proofread other sections of the document.
+  * Estimated Person-Hours: <b> 1 hours
+  * Actual Person-Hours: <b> 1 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
   * I worked on updating the methodology section, added tickets, estimated hours, and actual hours to the document. 
