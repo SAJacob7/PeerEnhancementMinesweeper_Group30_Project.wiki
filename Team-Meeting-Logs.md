@@ -74,15 +74,15 @@
   * Estimated Person-Hours:<b> 2 Hours
   * Actual Person-Hours:<b> 5 Hours
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
+  * I worked on the Medium and Hard AI mode by creating the basic logic and structure/design of the two components, while also helping with integrating and coding it. I also helped with debugging, testing, and commenting the code.
+  * Estimated Person-Hours: 3 hours<b> 
+  * Actual Person-Hours: 7 hours<b> 
 <br/>
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51
-* 
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
 
 **_Follow-Up Actions_:** Create the System Architecture document next meeting. <br />
 
@@ -116,8 +116,8 @@
   * Estimated Person-Hours:<b> 1 Hour
   * Actual Person-Hours:<b> 1 Hour
 * Sophia: 
-  * Tickets Worked On: 
-  * 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  * I worked on the Aiding Future Extensions section and the Data Flow section. I also proof-read all the other sections and fixed any mistakes.
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 <br/>
