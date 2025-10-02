@@ -54,10 +54,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/51, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/52
+  * I collaborated with the rest of the team to reimplement and finish the Medium and Hard AI modes after the requirements changed.
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours: <b> 5 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -96,10 +96,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/55
+  * I worked on the Key Data Structure portion of the documentation, explaining the core components of the Board class.
+  * Estimated Person-Hours: <b> 1 hour 
+  * Actual Person-Hours: <b> 1 hour
 * Kusuma: 
   * Tickets Worked On: 
   * 
